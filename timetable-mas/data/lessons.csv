@@ -1,0 +1,25 @@
+﻿# Учебный план на неделю: код;дисциплина;вид;преподаватель;группы;режим;пар в неделю
+# Вид: LECTURE — лекция, PRACTICE — практика, LAB — лабораторная (нужен комп. класс)
+# Режим: STREAM — все перечисленные группы вместе (потоковое занятие),
+#        EACH   — отдельное занятие для каждой группы
+L01;Системы искусственного интеллекта;LECTURE;sokolov;PRO301,PRO302,PRO303;STREAM;1
+L02;Системы искусственного интеллекта;LAB;belova;PRO301,PRO302,PRO303;EACH;2
+L03;Базы данных;LECTURE;kuznetsov;PRO301,PRO302,PRO303,IVT301;STREAM;1
+L04;Базы данных;LAB;morozova;PRO301,PRO302,PRO303,IVT301;EACH;1
+L05;Компьютерные сети;LECTURE;volkov;PRO301,PRO302,PRO303,IVT301;STREAM;1
+L06;Компьютерные сети;PRACTICE;volkov;PRO301,PRO302,PRO303,IVT301;EACH;1
+L07;Web-программирование;LECTURE;lebedeva;PRO301,PRO302,PRO303;STREAM;1
+L08;Web-программирование;LAB;lebedeva;PRO301,PRO302,PRO303;EACH;1
+L09;Тестирование ПО;LECTURE;orlov;PRO301,PRO302,PRO303;STREAM;1
+L10;Тестирование ПО;LAB;orlov;PRO301,PRO302,PRO303;EACH;1
+L11;Иностранный язык;PRACTICE;nikitina;PRO301,PRO302,PRO303,MO301,MO302,IVT301;EACH;2
+L12;Философия;LECTURE;fedorov;PRO301,PRO302,PRO303,MO301,MO302,IVT301;STREAM;1
+L13;Методы искусственного интеллекта;LECTURE;sokolov;MO301,MO302;STREAM;1
+L14;Методы искусственного интеллекта;LAB;belova;MO301,MO302;EACH;2
+L15;Машинное обучение;LECTURE;grigoriev;MO301,MO302,IVT301;STREAM;1
+L16;Машинное обучение;LAB;grigoriev;MO301,MO302,IVT301;EACH;1
+L17;Математическая статистика;LECTURE;zaitseva;MO301,MO302;STREAM;1
+L18;Математическая статистика;PRACTICE;zaitseva;MO301,MO302;EACH;2
+L19;Операционные системы;LECTURE;kuznetsov;IVT301;STREAM;1
+L20;Операционные системы;LAB;kuznetsov;IVT301;EACH;2
+L21;Базы данных;LAB;morozova;MO301,MO302;EACH;1

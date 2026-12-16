@@ -1,0 +1,62 @@
+Dec 08, 2026 11:05:11 PM jade.core.Runtime beginContainer
+INFO: ----------------------------------
+    This is JADE 4.6.0 (null) provided by null
+    downloaded in Open Source, under LGPL restrictions,
+    at http://jade.tilab.com/
+----------------------------------------
+Dec 08, 2026 11:05:11 PM jade.imtp.leap.LEAPIMTPManager initialize
+INFO: Listening for intra-platform commands on address:
+- jicp://127.0.0.1:61235
+
+Dec 08, 2026 11:05:12 PM jade.core.BaseService init
+INFO: Service jade.core.management.AgentManagement initialized
+Dec 08, 2026 11:05:12 PM jade.core.BaseService init
+INFO: Service jade.core.messaging.Messaging initialized
+Dec 08, 2026 11:05:12 PM jade.core.BaseService init
+INFO: Service jade.core.resource.ResourceManagement initialized
+Dec 08, 2026 11:05:12 PM jade.core.BaseService init
+INFO: Service jade.core.mobility.AgentMobility initialized
+Dec 08, 2026 11:05:12 PM jade.core.BaseService init
+INFO: Service jade.core.event.Notification initialized
+Dec 08, 2026 11:05:12 PM jade.core.AgentContainerImpl joinPlatform
+INFO: --------------------------------------
+Agent container Main-Container@127.0.0.1 is ready.
+--------------------------------------------
+Dec 08, 2026 11:05:12 PM jade.core.Runtime beginContainer
+INFO: ----------------------------------
+    This is JADE 4.6.0 (null) provided by null
+    downloaded in Open Source, under LGPL restrictions,
+    at http://jade.tilab.com/
+----------------------------------------
+Dec 08, 2026 11:05:12 PM jade.imtp.leap.LEAPIMTPManager initialize
+INFO: Listening for intra-platform commands on address:
+- jicp://127.0.0.1:61235
+
+Dec 08, 2026 11:05:12 PM jade.core.BaseService init
+INFO: Service jade.core.management.AgentManagement initialized
+Dec 08, 2026 11:05:12 PM jade.core.BaseService init
+INFO: Service jade.core.messaging.Messaging initialized
+Dec 08, 2026 11:05:12 PM jade.core.BaseService init
+INFO: Service jade.core.resource.ResourceManagement initialized
+Dec 08, 2026 11:05:12 PM jade.core.BaseService init
+INFO: Service jade.core.mobility.AgentMobility initialized
+Dec 08, 2026 11:05:12 PM jade.core.BaseService init
+INFO: Service jade.core.event.Notification initialized
+Dec 08, 2026 11:05:12 PM jade.core.PlatformManagerImpl localAddNode
+INFO: Adding node <local-client> to the platform
+Dec 08, 2026 11:05:12 PM jade.core.PlatformManagerImpl$1 nodeAdded
+INFO: --- Node <local-client> ALIVE ---
+Dec 08, 2026 11:05:12 PM jade.core.AgentContainerImpl joinPlatform
+INFO: --------------------------------------
+Agent container local-client@127.0.0.1 is ready.
+--------------------------------------------
+Dec 08, 2026 11:05:28 PM jade.core.nodeMonitoring.BlockingNodeFailureMonitor run
+INFO: PING from node local-client returned [EXIT]
+Dec 08, 2026 11:05:28 PM jade.core.PlatformManagerImpl removeTerminatedNode
+INFO: --- Node <local-client> TERMINATED ---
+Dec 08, 2026 11:05:28 PM jade.core.PlatformManagerImpl localRemoveNode
+INFO: Removing node <local-client> from the platform
+Dec 08, 2026 11:05:28 PM jade.core.messaging.MessageManager shutdown
+INFO: MessageManager shutting down ...
+Dec 08, 2026 11:05:28 PM jade.core.Runtime$1 run
+INFO: JADE is closing down now.

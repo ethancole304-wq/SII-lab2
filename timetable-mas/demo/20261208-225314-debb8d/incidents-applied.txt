@@ -1,0 +1,4 @@
+room-off K303 ВТ1-6
+room-off B203 ЧТ1-6
+teacher-sick belova ВТ1-6
+group-off PRO303 СР1-6

@@ -1,0 +1,167 @@
+Dec 08, 2026 11:03:17 PM jade.core.Runtime beginContainer
+INFO: ----------------------------------
+    This is JADE 4.6.0 (null) provided by null
+    downloaded in Open Source, under LGPL restrictions,
+    at http://jade.tilab.com/
+----------------------------------------
+Dec 08, 2026 11:03:17 PM jade.imtp.leap.LEAPIMTPManager initialize
+INFO: Listening for intra-platform commands on address:
+- jicp://127.0.0.1:61161
+
+Dec 08, 2026 11:03:18 PM jade.imtp.leap.JICP.JICPServer$ConnectionHandler run
+SEVERE: Communication error reading incoming packet from /127.0.0.1:61171
+java.io.EOFException: EOF reading packet header
+	at jade.imtp.leap.JICP.JICPPacket.read(JICPPacket.java:343)
+	at jade.imtp.leap.JICP.JICPPacket.readFrom(JICPPacket.java:282)
+	at jade.imtp.leap.JICP.JICPConnection.readPacket(JICPConnection.java:162)
+	at jade.imtp.leap.JICP.JICPServer$ConnectionHandler.run(JICPServer.java:458)
+Dec 08, 2026 11:03:18 PM jade.core.BaseService init
+INFO: Service jade.core.management.AgentManagement initialized
+Dec 08, 2026 11:03:18 PM jade.core.BaseService init
+INFO: Service jade.core.messaging.Messaging initialized
+Dec 08, 2026 11:03:18 PM jade.core.BaseService init
+INFO: Service jade.core.resource.ResourceManagement initialized
+Dec 08, 2026 11:03:18 PM jade.core.BaseService init
+INFO: Service jade.core.mobility.AgentMobility initialized
+Dec 08, 2026 11:03:18 PM jade.core.BaseService init
+INFO: Service jade.core.event.Notification initialized
+Dec 08, 2026 11:03:18 PM jade.core.AgentContainerImpl joinPlatform
+INFO: --------------------------------------
+Agent container Main-Container@127.0.0.1 is ready.
+--------------------------------------------
+[server] платформа JADE запущена, порт 61161. Клиенты подключаются так: Client -host <IP этого компьютера> -port 61161
+[dispatcher] загружен учебный план для проверки: 57 занятий в неделю
+[dispatcher] жду агентов: аудиторий 9, преподавателей 11, групп 6 (запустите клиентов)
+Dec 08, 2026 11:03:19 PM jade.core.PlatformManagerImpl localAddNode
+INFO: Adding node <rooms-client> to the platform
+Dec 08, 2026 11:03:19 PM jade.core.PlatformManagerImpl localAddNode
+INFO: Adding node <people-client> to the platform
+Dec 08, 2026 11:03:19 PM jade.core.PlatformManagerImpl$1 nodeAdded
+INFO: --- Node <rooms-client> ALIVE ---
+Dec 08, 2026 11:03:19 PM jade.core.PlatformManagerImpl$1 nodeAdded
+INFO: --- Node <people-client> ALIVE ---
+[dispatcher] подключились: аудиторий 9/9, преподавателей 11/11, групп 0/6
+[dispatcher] подключились: аудиторий 9/9, преподавателей 11/11, групп 6/6
+[dispatcher] все группы подтвердили готовность: 6
+[dispatcher] === этап 1: общий старт — все группы одновременно согласуют свои занятия (57 занятий) ===
+[dispatcher] общий START для прохода 1: 6 групп
+[dispatcher] проход 1, ПРО-301Б: поток 82, 1289.2 мс, согласовано 14 из 14, отказов брони 3
+[dispatcher] проход 1, ПРО-302Б: поток 83, 1002.9 мс, согласовано 8 из 8, отказов брони 1
+[dispatcher] проход 1, ПРО-303Б: поток 84, 1113.7 мс, согласовано 8 из 8, отказов брони 3
+[dispatcher] проход 1, МО-301Б: поток 85, 1183.3 мс, согласовано 11 из 11, отказов брони 2
+[dispatcher] проход 1, МО-302Б: поток 86, 946.2 мс, согласовано 8 из 8, отказов брони 1
+[dispatcher] проход 1, ИВТ-301Б: поток 87, 1066.4 мс, согласовано 8 из 8, отказов брони 2
+[dispatcher] проход 1: максимум групп с перекрывающимися интервалами в одной JVM — 6 из 6
+[dispatcher] после первичной расстановки: занятий 57/57, F = 43.19
+[dispatcher] === этап 2: проход улучшения 1 — все группы одновременно пересогласуют свои занятия ===
+[dispatcher] общий START для прохода 2: 6 групп
+[dispatcher] проход 2, ПРО-301Б: поток 82, 673.6 мс, согласовано 14 из 14, отказов брони 0
+[dispatcher] проход 2, ПРО-302Б: поток 83, 485.6 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 2, ПРО-303Б: поток 84, 460.5 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 2, МО-301Б: поток 85, 472.4 мс, согласовано 11 из 11, отказов брони 0
+[dispatcher] проход 2, МО-302Б: поток 86, 414.6 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 2, ИВТ-301Б: поток 87, 399.7 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 2: максимум групп с перекрывающимися интервалами в одной JVM — 6 из 6
+[dispatcher] проход 1: группы перенесли 7 занятий, F = 32.64
+[dispatcher] === этап 2: проход улучшения 2 — все группы одновременно пересогласуют свои занятия ===
+[dispatcher] общий START для прохода 3: 6 групп
+[dispatcher] проход 3, ПРО-301Б: поток 82, 354.5 мс, согласовано 14 из 14, отказов брони 0
+[dispatcher] проход 3, ПРО-302Б: поток 83, 293.7 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 3, ПРО-303Б: поток 84, 278.2 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 3, МО-301Б: поток 85, 328.5 мс, согласовано 11 из 11, отказов брони 0
+[dispatcher] проход 3, МО-302Б: поток 86, 316.3 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 3, ИВТ-301Б: поток 87, 308.2 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 3: максимум групп с перекрывающимися интервалами в одной JVM — 6 из 6
+[dispatcher] проход 2: группы перенесли 0 занятий, F = 32.64
+[dispatcher] расписание построено за 2.6 с, сообщений между агентами: 5548
+F = 32.64
+  Непоставленные занятия                  0.00 × 1000.00 =     0.00
+  Окна студентов (чел. × пар)             0.00 ×    0.40 =     0.00
+  Окна преподавателей                     0.00 ×    6.00 =     0.00
+  Пары в нежелательное время              0.00 ×    8.00 =     0.00
+  Поздние пары студентов (чел. × пар)     0.00 ×    0.12 =     0.00
+  Пары сверх нормы в день                 0.00 ×    5.00 =     0.00
+  Повтор дисциплины за день               0.00 ×    4.00 =     0.00
+  Сумма долей свободных мест              8.16 ×    4.00 =    32.64
+  Практика в поточной аудитории           0.00 ×    6.00 =     0.00
+[dispatcher] результат записан в C:\Users\Akhtyamov\Documents\UUST\СИИ\sii-lab2-jade-parallel\timetable-mas\demo\20261208-230317-tcp\baseline\schedule.txt и schedule.html (проверка: нарушений нет)
+[dispatcher] результат записан в C:\Users\Akhtyamov\Documents\UUST\СИИ\sii-lab2-jade-parallel\timetable-mas\demo\20261208-230317-tcp\schedule.txt и schedule.html (проверка: нарушений нет)
+[dispatcher] === сценарий незапланированных ситуаций: data\incidents.txt ===
+[dispatcher] Аудитория К-303 (комп. класс) недоступна: вторник, весь день
+[dispatcher] агент room_K303 сам снял занятий: 3 и уведомил группы-организаторы
+[dispatcher]   Web-программирование (лабораторная, ПРО-302Б): вторник, 3 пара — другая аудитория: К-303 (комп. класс) → К-302 (комп. класс), время прежнее
+[dispatcher]   Методы искусственного интеллекта (лабораторная, МО-302Б): вторник, 1 пара — другая аудитория: К-303 (комп. класс) → К-301 (комп. класс), время прежнее
+[dispatcher]   Базы данных (лабораторная, МО-302Б): вторник, 2 пара, К-303 (комп. класс) → пятница, 3 пара, К-303 (комп. класс)
+[dispatcher]   Итог: штраф F = 43,41, назначено 57 из 57 занятий
+[dispatcher] результат записан в C:\Users\Akhtyamov\Documents\UUST\СИИ\sii-lab2-jade-parallel\timetable-mas\demo\20261208-230317-tcp\schedule.txt и schedule.html (проверка: нарушений нет)
+[dispatcher] Аудитория Б-203 недоступна: четверг, весь день
+[dispatcher] агент room_B203 сам снял занятий: 4 и уведомил группы-организаторы
+[dispatcher]   Иностранный язык (практика, ПРО-303Б): четверг, 3 пара — другая аудитория: Б-203 → Б-201, время прежнее
+[dispatcher]   Математическая статистика (практика, МО-301Б): четверг, 1 пара — другая аудитория: Б-203 → Б-204, время прежнее
+[dispatcher]   Иностранный язык (практика, ИВТ-301Б): четверг, 2 пара — другая аудитория: Б-203 → Б-201, время прежнее
+[dispatcher]   Иностранный язык (практика, МО-301Б): четверг, 4 пара — другая аудитория: Б-203 → Б-201, время прежнее
+[dispatcher]   Итог: штраф F = 45,08, назначено 57 из 57 занятий
+[dispatcher] результат записан в C:\Users\Akhtyamov\Documents\UUST\СИИ\sii-lab2-jade-parallel\timetable-mas\demo\20261208-230317-tcp\schedule.txt и schedule.html (проверка: нарушений нет)
+[dispatcher] Преподаватель Белова Е.Н. не может провести занятия: вторник, весь день
+[dispatcher] агент teacher_belova сам снял занятий: 3 и уведомил группы-организаторы
+[dispatcher]   Методы искусственного интеллекта (лабораторная, МО-302Б): вторник, 1 пара — замена преподавателя: Белова Е.Н. → Соколов А.П., время и аудитория прежние
+[dispatcher]   Системы искусственного интеллекта (лабораторная, ПРО-301Б): вторник, 3 пара — замена преподавателя: Белова Е.Н. → Соколов А.П., время и аудитория прежние
+[dispatcher]   Системы искусственного интеллекта (лабораторная, ПРО-303Б): вторник, 2 пара — замена преподавателя: Белова Е.Н. → Соколов А.П., время и аудитория прежние
+[dispatcher]   Итог: штраф F = 45,08, назначено 57 из 57 занятий
+[dispatcher] результат записан в C:\Users\Akhtyamov\Documents\UUST\СИИ\sii-lab2-jade-parallel\timetable-mas\demo\20261208-230317-tcp\schedule.txt и schedule.html (проверка: нарушений нет)
+[dispatcher] Группа ПРО-303Б занята: среда, весь день
+[dispatcher] агент group_PRO303 сам снял занятий: 2 и уведомил группы-организаторы
+[dispatcher]   Компьютерные сети (практика, ПРО-303Б): среда, 1 пара, Б-203 → вторник, 4 пара, Б-201
+[dispatcher]   Web-программирование (лабораторная, ПРО-303Б): среда, 2 пара, К-302 (комп. класс) → четверг, 1 пара, К-301 (комп. класс)
+[dispatcher]   Итог: штраф F = 51,32, назначено 57 из 57 занятий
+[dispatcher] результат записан в C:\Users\Akhtyamov\Documents\UUST\СИИ\sii-lab2-jade-parallel\timetable-mas\demo\20261208-230317-tcp\schedule.txt и schedule.html (проверка: нарушений нет)
+[dispatcher] === optimize: проход улучшения 1 — все группы одновременно пересогласуют свои занятия ===
+[dispatcher] общий START для прохода 4: 6 групп
+[dispatcher] проход 4, ПРО-301Б: поток 82, 229.6 мс, согласовано 14 из 14, отказов брони 0
+[dispatcher] проход 4, ПРО-302Б: поток 83, 157.2 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 4, ПРО-303Б: поток 84, 220.2 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 4, МО-301Б: поток 85, 223.7 мс, согласовано 11 из 11, отказов брони 0
+[dispatcher] проход 4, МО-302Б: поток 86, 207.9 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 4, ИВТ-301Б: поток 87, 182.6 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 4: максимум групп с перекрывающимися интервалами в одной JVM — 6 из 6
+[dispatcher] проход 1: группы перенесли 5 занятий, F = 34.86
+[dispatcher] === optimize: проход улучшения 2 — все группы одновременно пересогласуют свои занятия ===
+[dispatcher] общий START для прохода 5: 6 групп
+[dispatcher] проход 5, ПРО-301Б: поток 82, 320.2 мс, согласовано 14 из 14, отказов брони 0
+[dispatcher] проход 5, ПРО-302Б: поток 83, 218.0 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 5, ПРО-303Б: поток 84, 229.5 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 5, МО-301Б: поток 85, 272.0 мс, согласовано 11 из 11, отказов брони 0
+[dispatcher] проход 5, МО-302Б: поток 86, 211.5 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 5, ИВТ-301Б: поток 87, 205.3 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 5: максимум групп с перекрывающимися интервалами в одной JVM — 6 из 6
+[dispatcher] проход 2: группы перенесли 2 занятий, F = 33.36
+[dispatcher] === optimize: проход улучшения 3 — все группы одновременно пересогласуют свои занятия ===
+[dispatcher] общий START для прохода 6: 6 групп
+[dispatcher] проход 6, ПРО-301Б: поток 82, 448.1 мс, согласовано 14 из 14, отказов брони 0
+[dispatcher] проход 6, ПРО-302Б: поток 83, 367.1 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 6, ПРО-303Б: поток 84, 356.5 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 6, МО-301Б: поток 85, 438.6 мс, согласовано 11 из 11, отказов брони 0
+[dispatcher] проход 6, МО-302Б: поток 86, 400.7 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 6, ИВТ-301Б: поток 87, 378.7 мс, согласовано 8 из 8, отказов брони 0
+[dispatcher] проход 6: максимум групп с перекрывающимися интервалами в одной JVM — 6 из 6
+[dispatcher] проход 3: группы перенесли 0 занятий, F = 33.36
+[dispatcher] Общая оптимизация расписания: штраф F 51,32 → 33,36, изменено назначений: 6
+[dispatcher] результат записан в C:\Users\Akhtyamov\Documents\UUST\СИИ\sii-lab2-jade-parallel\timetable-mas\demo\20261208-230317-tcp\schedule.txt и schedule.html (проверка: нарушений нет)
+[dispatcher] готово. Команды: room-off, teacher-sick, group-off, optimize, деканат, show, save, help, exit
+[server] завершение работы
+Dec 08, 2026 11:03:33 PM jade.core.nodeMonitoring.BlockingNodeFailureMonitor run
+INFO: PING from node rooms-client returned [EXIT]
+Dec 08, 2026 11:03:33 PM jade.core.PlatformManagerImpl removeTerminatedNode
+INFO: --- Node <rooms-client> TERMINATED ---
+Dec 08, 2026 11:03:33 PM jade.core.PlatformManagerImpl localRemoveNode
+INFO: Removing node <rooms-client> from the platform
+Dec 08, 2026 11:03:34 PM jade.core.nodeMonitoring.BlockingNodeFailureMonitor run
+INFO: PING from node people-client returned [EXIT]
+Dec 08, 2026 11:03:34 PM jade.core.PlatformManagerImpl removeTerminatedNode
+INFO: --- Node <people-client> TERMINATED ---
+Dec 08, 2026 11:03:34 PM jade.core.PlatformManagerImpl localRemoveNode
+INFO: Removing node <people-client> from the platform
+Dec 08, 2026 11:03:34 PM jade.core.messaging.MessageManager shutdown
+INFO: MessageManager shutting down ...
+Dec 08, 2026 11:03:34 PM jade.core.Runtime$1 run
+INFO: JADE is closing down now.

@@ -1,0 +1,26 @@
+Dec 08, 2026 10:53:30 PM jade.core.Runtime beginContainer
+INFO: ----------------------------------
+    This is JADE 4.6.0 (null) provided by null
+    downloaded in Open Source, under LGPL restrictions,
+    at http://jade.tilab.com/
+----------------------------------------
+Dec 08, 2026 10:53:30 PM jade.imtp.leap.LEAPIMTPManager initialize
+INFO: Listening for intra-platform commands on address:
+- jicp://127.0.0.1:60551
+
+Dec 08, 2026 10:53:31 PM jade.core.BaseService init
+INFO: Service jade.core.management.AgentManagement initialized
+Dec 08, 2026 10:53:31 PM jade.core.BaseService init
+INFO: Service jade.core.messaging.Messaging initialized
+Dec 08, 2026 10:53:31 PM jade.core.BaseService init
+INFO: Service jade.core.resource.ResourceManagement initialized
+Dec 08, 2026 10:53:31 PM jade.core.BaseService init
+INFO: Service jade.core.mobility.AgentMobility initialized
+Dec 08, 2026 10:53:31 PM jade.core.BaseService init
+INFO: Service jade.core.event.Notification initialized
+Dec 08, 2026 10:53:31 PM jade.core.AgentContainerImpl joinPlatform
+INFO: --------------------------------------
+Agent container Main-Container@127.0.0.1 is ready.
+--------------------------------------------
+Dec 08, 2026 10:53:34 PM jade.core.messaging.MessageManager shutdown
+INFO: MessageManager shutting down ...

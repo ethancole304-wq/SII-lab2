@@ -1,0 +1,12 @@
+[
+  {"url":"run/baseline/schedule.html#group-PRO302","width":1100,"selector":[".overview","#filters","#group-PRO302"],"out":"screens/01-group-pro302-clean.png"},
+  {"url":"run/schedule.html#group-PRO302","width":1100,"selector":[".overview","#filters","#group-PRO302"],"out":"screens/01-group-pro302-final.png"},
+  {"url":"run/baseline/schedule.html#room-K303","width":1100,"selector":"#room-K303","out":"screens/02-room-k303-before.png"},
+  {"url":"run/schedule.html#room-K303","width":1100,"selector":"#room-K303","out":"screens/03-room-k303-after.png"},
+  {"url":"run/schedule.html#teacher-sokolov","width":1100,"selector":"#teacher-sokolov","out":"screens/04-teacher-sokolov-after.png"},
+  {"url":"run/schedule.html#quality","width":1100,"actions":["document.querySelectorAll('#quality details').forEach(d => d.open = true)"],"selector":"#quality","pad":0,"out":"screens/05-quality.png"},
+  {"url":"run/baseline/schedule.html#quality","width":1100,"actions":["document.querySelectorAll('#quality details').forEach(d => d.open = true)"],"selector":"#quality","pad":0,"out":"screens/05-quality-clean.png"},
+  {"url":"run/schedule.html#changes","width":1100,"actions":["document.getElementById('changes').open = true"],"selector":"#changes","pad":0,"out":"screens/06-changes.png"},
+  {"url":"run/schedule.html#consultations","width":1100,"selector":"#consultations","out":"screens/07-consultations.png"},
+  {"url":"run/baseline/schedule.html#agents","width":1100,"selector":"#agents","pad":0,"out":"screens/09-agents.png"}
+]
